@@ -32,7 +32,7 @@ State differences between Python 2 and Python 3 version. Write a Python program 
 ##### Output:
 ![](https://github.com/Sravanthi-Gogadi/PythonDeeplearningCourse/blob/master/ICP1/Documentation/3b.PNG)
 
-#### Link to source code:
+
 [Link to source](https://github.com/Sravanthi-Gogadi/PythonDeeplearningCourse/tree/master/ICP1/Source)
 
 

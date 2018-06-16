@@ -1,7 +1,7 @@
 ## Team: #5
 ### Name: Sravanthi Gogadi, Class ID: 9
 ### Name: Bhargavi Nadendla, Class ID: 21
-### Youtube link: Lab1
+### Youtube link: [LAB1](https://www.youtube.com/watch?v=aaht57NGkyI)
 ## Objective
 The main aim is to learn python programming through concepts like
 1. Sets and Dictionaries
@@ -59,4 +59,4 @@ Using NumPy create random vector of size 15 having only Integers in the range 0-
 ### Output:
 ![](https://github.com/Sravanthi-Gogadi/PythonDeeplearningCourse/blob/master/LAB1/Documentation/6op.PNG)
 
-
+[Link to source code](https://github.com/Sravanthi-Gogadi/PythonDeeplearningCourse/tree/master/LAB1/Source)

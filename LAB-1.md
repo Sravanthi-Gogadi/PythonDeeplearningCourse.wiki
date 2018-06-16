@@ -1,4 +1,3 @@
-# Lab1
 ## Team: #5
 ### Name: Sravanthi Gogadi, Class ID: 9
 ### Name: Bhargavi Nadendla, Class ID: 21

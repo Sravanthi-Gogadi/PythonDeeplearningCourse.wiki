@@ -42,7 +42,16 @@ Consider the following scenario. You have a list of students who are attending c
 Write a python program to create any one of the following management systems. You can also pick one of your own. a. Library Management System (e.g. classes Person, Student, Librarian, Book etc.)b. Airline Booking Reservation System (e.g. classes Flight, Person, Employee, Passenger etc.)c. Hotel Reservation System (e.g. classes Room, Occupants, Employee etc.)d. Student Enrollment System (e.g. classes Student, System, Grades etc.)e. Expense Tracker System (e.g. classes Expense, Transaction Category etc.) 
 ### Approach : Implemented Airline Booking Reservation System
 ### Input:
+#### Created five Classes: Person, Passenger, FlightDetails, SeatingAllotment and Booking
+![](https://github.com/Sravanthi-Gogadi/PythonDeeplearningCourse/blob/master/LAB1/Documentation/51.PNG)
+#### Used _init_ constructor in all the classes and defined private member of person class
+![](https://github.com/Sravanthi-Gogadi/PythonDeeplearningCourse/blob/master/LAB1/Documentation/52.PNG)
+#### Used inheritance concept where booking class inherits seating details class
+![](https://github.com/Sravanthi-Gogadi/PythonDeeplearningCourse/blob/master/LAB1/Documentation/53.PNG)
+#### Implemented Multiple Inheritance where Passenger class inherits Person, FlightDetails and Booking classes
+![](https://github.com/Sravanthi-Gogadi/PythonDeeplearningCourse/blob/master/LAB1/Documentation/54.PNG)
 ### Output:
+![](https://github.com/Sravanthi-Gogadi/PythonDeeplearningCourse/blob/master/LAB1/Documentation/5op.PNG)
 ## Task6
 Using NumPy create random vector of size 15 having only Integers in the range 0-20. Write a program to find the most frequent item/value in the vector list. 
 ### Input:

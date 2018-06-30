@@ -22,7 +22,9 @@ Implement Support Vector Machine classification
 ## Task3
 Reading an input and applying NLP techniques on the data
 ### Input:
+#### Sample.txt:
 ![](https://github.com/Sravanthi-Gogadi/PythonDeeplearningCourse/blob/master/LAB2/Documentation/sample4.PNG)
+#### Input Program:
 ![](https://github.com/Sravanthi-Gogadi/PythonDeeplearningCourse/blob/master/LAB2/Documentation/3ip.PNG)
 ### Output:
 ![](https://github.com/Sravanthi-Gogadi/PythonDeeplearningCourse/blob/master/LAB2/Documentation/3op.PNG)

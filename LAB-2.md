@@ -19,13 +19,13 @@
 ## Task3
 
 ### Input:
+![](https://github.com/Sravanthi-Gogadi/PythonDeeplearningCourse/blob/master/LAB2/Documentation/sample4.PNG)
 ![](https://github.com/Sravanthi-Gogadi/PythonDeeplearningCourse/blob/master/LAB2/Documentation/3ip.PNG)
 ### Output:
 ![](https://github.com/Sravanthi-Gogadi/PythonDeeplearningCourse/blob/master/LAB2/Documentation/3op.PNG)
 ## Task4
 
 ### Input:
-![](https://github.com/Sravanthi-Gogadi/PythonDeeplearningCourse/blob/master/LAB2/Documentation/sample4.PNG)
 ![](https://github.com/Sravanthi-Gogadi/PythonDeeplearningCourse/blob/master/LAB2/Documentation/4.PNG)
 ### Output:
 ![](https://github.com/Sravanthi-Gogadi/PythonDeeplearningCourse/blob/master/LAB2/Documentation/4op.PNG)

@@ -26,7 +26,7 @@
 
 ### Input:
 ![](https://github.com/Sravanthi-Gogadi/PythonDeeplearningCourse/blob/master/LAB2/Documentation/sample4.PNG)
-![](https://github.com/Sravanthi-Gogadi/PythonDeeplearningCourse/blob/master/LAB2/Documentation/4ip.PNG)
+![](https://github.com/Sravanthi-Gogadi/PythonDeeplearningCourse/blob/master/LAB2/Documentation/4.PNG)
 ### Output:
 ![](https://github.com/Sravanthi-Gogadi/PythonDeeplearningCourse/blob/master/LAB2/Documentation/4op.PNG)
 ![](https://github.com/Sravanthi-Gogadi/PythonDeeplearningCourse/blob/master/LAB2/Documentation/4op1.PNG)

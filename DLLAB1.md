@@ -8,7 +8,10 @@ This assignment is mainly focussed on learning the deep learning algorithms like
 ### Problem 1:
 Perform logistic regression on a dataset using tensorflow
 ### Approach:
-For this problem we have used the popular **Kaggle Breast Cancer Wisconsin dataset** which has 569 data points in which 212 are diagnoised as malignant for performing Logistic Regression. There are many features of cell nuclues on which the diagnosis result is based on for example radius, smoothness, concavity and perimeter of the nucleus cell body etc. We have replaced the malignant 'M' as 1 and Benign 'B' as 0 and have performed the required data preprocessing to find the missing values and normalizing the given features.
+For this problem, we have used the popular **Kaggle Breast Cancer Wisconsin dataset** which has 569 data points in which 212 are diagnosed as malignant for performing Logistic Regression. There are many features of cell nucleus on which the diagnosis result is based on for example radius, smoothness, concavity and perimeter of the nucleus cell body etc. We have replaced the malignant 'M' as 1 and Benign 'B' as 0 and have performed the required data preprocessing to find the missing values and normalizing the given features.
+### Dataset:
+![](https://github.com/Sravanthi-Gogadi/PythonDeeplearningCourse/blob/master/DeepLearning/LAB1/Documentation/dataset.PNG)
+
 Later we tested the dataset using various hyperparameters to reduce the loss.
 ### Tabulated Results
 |     Optimizer        | Learning Rate |   Steps |   Loss  |

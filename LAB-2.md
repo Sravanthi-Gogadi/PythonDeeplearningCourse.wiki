@@ -38,4 +38,4 @@ Report your views on the k nearest neighbor algorithm when we change the K how i
 ![](https://github.com/Sravanthi-Gogadi/PythonDeeplearningCourse/blob/master/PythonProgramming/LAB2/Documentation/4op1.PNG)
 
 
-[Link to source code](https://github.com/Sravanthi-Gogadi/PythonDeeplearningCourse/blob/master/PythonProgramming/LAB2/Documentation/Source)
+[Link to source code](https://github.com/Sravanthi-Gogadi/PythonDeeplearningCourse/tree/master/PythonProgramming/LAB2/Source)
